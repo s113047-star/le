@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemini - Memory Matrix</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Gemini - Memory Matrix</h1>
+        <div id="game-stats">
+            <p>步數: <span id="moves-count">0</span></p>
+        </div>
+    </header>
+    
+    <main>
+        <div id="game-board"></div>
+    </main>
+
+    <div id="controls">
+        <button id="restart-btn">重新開始</button>
+    </div>
+
+    <div id="win-modal" class="hidden">
+        <div class="modal-content">
+            <h2>恭喜你！</h2>
+            <p>你以 <span id="final-moves"></span> 步完成了遊戲！</p>
+            <button id="win-restart-btn">再玩一次</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
